@@ -1,0 +1,5 @@
+studentId,name,attendancePercent,avgMarks,status
+1,Ram,90.0,87.5,PASS
+2,Susthanth,70.0,57.5,PASS
+3,Jahnavi,80.0,72.5,PASS
+4,Akhila,40.0,35.0,FAIL

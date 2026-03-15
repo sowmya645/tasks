@@ -1,0 +1,12 @@
+{
+    "totalStudents": 4,
+    "avgAttendance": 70.0,
+    "avgMarks": 63.125,
+    "passCount": 3,
+    "failCount": 1,
+    "top3Students": [
+        "Ram",
+        "Jahnavi",
+        "Susthanth"
+    ]
+}
